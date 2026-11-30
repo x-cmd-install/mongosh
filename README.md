@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 26 | 15 | 0 | 0 | 48 |
-| last60d | 2026-09-30 | 5 | 54 | 21 | 0 | 0 | 97 |
-| 90d | 2026-08-31 | 7 | 79 | 24 | 0 | 0 | 159 |
-| last180d | 2026-06-02 | 11 | 150 | 27 | 0 | 0 | 292 |
-| 360d | 2025-12-04 | 16 | 259 | 28 | 0 | 0 | 510 |
-| last720d | 2024-12-09 | 33 | 550 | 32 | 0 | 0 | 1056 |
+| 30d | 2026-10-31 | 2 | 26 | 15 | 0 | 0 | 48 |
+| last60d | 2026-10-01 | 5 | 50 | 21 | 0 | 0 | 97 |
+| 90d | 2026-09-01 | 7 | 78 | 24 | 0 | 0 | 159 |
+| last180d | 2026-06-03 | 11 | 149 | 27 | 0 | 0 | 292 |
+| 360d | 2025-12-05 | 16 | 256 | 28 | 0 | 0 | 510 |
+| last720d | 2024-12-10 | 33 | 543 | 32 | 0 | 0 | 1054 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:05:45Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T07:55:26Z._
