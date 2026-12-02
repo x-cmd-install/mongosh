@@ -14,12 +14,12 @@ x install mongosh
 
 ## Code insight
 
-Total: **180,134** lines of code across **766** files in the top 5 languages.
+Total: **180,133** lines of code across **767** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 93,883 | 6,161 | 9,306 | 390 |
-| Json | 74,839 | 0 | 2 | 97 |
+| TypeScript | 94,055 | 6,164 | 9,338 | 391 |
+| Json | 74,666 | 0 | 2 | 97 |
 | Tsx | 3,423 | 123 | 558 | 38 |
 | JavaScript | 3,373 | 934 | 288 | 212 |
 | Kotlin | 2,821 | 43 | 375 | 29 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.14.3` (2026-11-19)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 53
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 156 · **Merged PRs**: 2730 · **Open PRs**: 36 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4688
+- **Releases**: 156 · **Merged PRs**: 2734 · **Open PRs**: 36 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4694
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 31 | 16 | 0 | 0 | 58 |
-| last60d | 2026-10-02 | 5 | 57 | 22 | 0 | 0 | 107 |
-| 90d | 2026-09-02 | 7 | 83 | 25 | 0 | 0 | 169 |
-| last180d | 2026-06-04 | 11 | 156 | 28 | 0 | 0 | 302 |
-| 360d | 2025-12-06 | 16 | 263 | 29 | 0 | 0 | 520 |
-| last720d | 2024-12-11 | 33 | 550 | 33 | 0 | 0 | 1061 |
+| 30d | 2026-11-02 | 2 | 35 | 16 | 0 | 0 | 64 |
+| last60d | 2026-10-03 | 5 | 61 | 22 | 0 | 0 | 113 |
+| 90d | 2026-09-03 | 7 | 87 | 25 | 0 | 0 | 175 |
+| last180d | 2026-06-05 | 11 | 159 | 28 | 0 | 0 | 308 |
+| 360d | 2025-12-07 | 16 | 267 | 29 | 0 | 0 | 526 |
+| last720d | 2024-12-12 | 33 | 548 | 33 | 0 | 0 | 1063 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:50:14Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:24:26Z._
