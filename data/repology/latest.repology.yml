@@ -249,12 +249,23 @@
     - wentworth@outlook.com
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: mongosh
   visiblename: mongosh
   version: 2.14.2
   origversion: null
   status: outdated
+  summary: MongoDB Shell
+  maintainers:
+    - wentworth@outlook.com
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: mongosh
+  visiblename: mongosh
+  version: 2.14.3
+  origversion: null
+  status: newest
   summary: MongoDB Shell
   maintainers:
     - wentworth@outlook.com
