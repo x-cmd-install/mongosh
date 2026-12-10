@@ -14,12 +14,12 @@ x install mongosh
 
 ## Code insight
 
-Total: **180,331** lines of code across **767** files in the top 5 languages.
+Total: **180,374** lines of code across **767** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 94,197 | 6,180 | 9,354 | 391 |
-| Json | 74,722 | 0 | 2 | 97 |
+| Json | 74,765 | 0 | 2 | 97 |
 | Tsx | 3,423 | 123 | 558 | 38 |
 | JavaScript | 3,373 | 934 | 288 | 212 |
 | Kotlin | 2,821 | 43 | 375 | 29 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.14.3` (2026-11-19)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 53
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 156 · **Merged PRs**: 2741 · **Open PRs**: 33 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4706
+- **Releases**: 156 · **Merged PRs**: 2745 · **Open PRs**: 31 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4713
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 33 | 9 | 0 | 0 | 56 |
-| last60d | 2026-10-10 | 4 | 62 | 16 | 0 | 0 | 114 |
-| 90d | 2026-09-10 | 7 | 85 | 20 | 0 | 0 | 173 |
-| last180d | 2026-06-12 | 11 | 165 | 25 | 0 | 0 | 319 |
-| 360d | 2025-12-14 | 16 | 267 | 26 | 0 | 0 | 528 |
-| last720d | 2024-12-19 | 30 | 549 | 30 | 0 | 0 | 1056 |
+| 30d | 2026-11-10 | 2 | 36 | 7 | 0 | 0 | 63 |
+| last60d | 2026-10-11 | 4 | 66 | 14 | 0 | 0 | 121 |
+| 90d | 2026-09-11 | 7 | 88 | 18 | 0 | 0 | 180 |
+| last180d | 2026-06-13 | 11 | 169 | 23 | 0 | 0 | 326 |
+| 360d | 2025-12-15 | 16 | 270 | 24 | 0 | 0 | 535 |
+| last720d | 2024-12-20 | 30 | 552 | 28 | 0 | 0 | 1063 |
 
 ## Release assets
 
@@ -123,15 +123,6 @@ Lowest-scoring checks:
 | [mongosh-2.14.3-win32-x64.zip.sig](https://github.com/mongodb-js/mongosh/releases/download/v2.14.3/mongosh-2.14.3-win32-x64.zip.sig) | 833 B | `native/win/x64` |
 | [mongosh-2.14.3-x64.msi](https://github.com/mongodb-js/mongosh/releases/download/v2.14.3/mongosh-2.14.3-x64.msi) | 62.9 MiB | `other` |
 
-## Distribution status
-
-Reported by **23** distros on [repology.org](https://repology.org/project/mongosh). **8** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.14.3` | ✅ latest |
-| Nix unstable | `2.14.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongosh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -141,4 +132,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:02:41Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:15:42Z._
