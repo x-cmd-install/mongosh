@@ -4,7 +4,7 @@
   visiblename: mongosh
   version: 2.14.3
   origversion: 2.14.3-1
-  status: newest
+  status: outdated
   summary: Rich Node.js REPL for interacting with MongoDB instances.
   maintainers:
     - dfimium499@aur
@@ -15,8 +15,8 @@
   srcname: mongosh-bin
   binname: mongosh-bin
   visiblename: mongosh-bin
-  version: 2.14.3
-  origversion: 2.14.3-1
+  version: 2.14.4
+  origversion: 2.14.4-1
   status: newest
   summary: An interactive shell to connect with MongoDB with syntax highlighting, autocomplete, contextual help and error messages.
   maintainers:
@@ -51,14 +51,14 @@
   visiblename: MongoDB Shell
   version: 2.14.3
   origversion: null
-  status: newest
+  status: outdated
   summary: The quickest way to connect to MongoDB and Atlas to work with your data and configure your database
 - repo: freebsd
   srcname: databases/mongosh
   binname: mongosh
   visiblename: databases/mongosh
   version: 2.14.0
-  origversion: 2.14.0_1
+  origversion: 2.14.0_2
   status: outdated
   summary: MongoDB Shell CLI REPL
   maintainers:
@@ -110,7 +110,7 @@
   visiblename: mongosh
   version: 2.14.3
   origversion: null
-  status: newest
+  status: outdated
   summary: MongoDB Shell to connect, configure, query, and work with your MongoDB database
 - repo: liguros_stable
   srcname: app-admin/mongosh-bin
@@ -265,7 +265,7 @@
   visiblename: mongosh
   version: 2.14.3
   origversion: null
-  status: newest
+  status: outdated
   summary: MongoDB Shell
   maintainers:
     - wentworth@outlook.com
@@ -275,7 +275,7 @@
   subrepo: extras
   binname: mongosh
   visiblename: mongosh
-  version: 2.14.3
+  version: 2.14.4
   origversion: null
   status: newest
   licenses:
@@ -285,7 +285,7 @@
   visiblename: development/mongodb-shell
   version: 2.14.3
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - willysr@slackbuilds.org
   categories:
@@ -294,7 +294,7 @@
   srcname: mongosh
   binname: mongosh
   visiblename: mongosh
-  version: 2.14.3
+  version: 2.14.4
   origversion: null
   status: newest
   summary: The MongoDB Shell
