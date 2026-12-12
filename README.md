@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.14.4` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 53
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2745 · **Open PRs**: 33 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4716
+- **Releases**: 157 · **Merged PRs**: 2746 · **Open PRs**: 32 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4718
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 33 | 9 | 0 | 0 | 65 |
-| last60d | 2026-10-12 | 5 | 66 | 16 | 0 | 0 | 123 |
-| 90d | 2026-09-12 | 8 | 88 | 20 | 0 | 0 | 182 |
-| last180d | 2026-06-14 | 12 | 169 | 25 | 0 | 0 | 328 |
-| 360d | 2025-12-16 | 17 | 270 | 26 | 0 | 0 | 537 |
-| last720d | 2024-12-21 | 31 | 552 | 30 | 0 | 0 | 1061 |
+| 30d | 2026-11-12 | 2 | 33 | 8 | 0 | 0 | 67 |
+| last60d | 2026-10-13 | 5 | 67 | 15 | 0 | 0 | 125 |
+| 90d | 2026-09-13 | 8 | 89 | 19 | 0 | 0 | 184 |
+| last180d | 2026-06-15 | 12 | 168 | 24 | 0 | 0 | 330 |
+| 360d | 2025-12-17 | 17 | 271 | 25 | 0 | 0 | 539 |
+| last720d | 2024-12-22 | 31 | 553 | 29 | 0 | 0 | 1063 |
 
 ## Release assets
 
@@ -123,15 +123,6 @@ Lowest-scoring checks:
 | [mongosh-2.14.4-win32-x64.zip.sig](https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-win32-x64.zip.sig) | 833 B | `native/win/x64` |
 | [mongosh-2.14.4-x64.msi](https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-x64.msi) | 63.1 MiB | `other` |
 
-## Distribution status
-
-Reported by **23** distros on [repology.org](https://repology.org/project/mongosh). **3** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.14.3` | ⚠️ outdated |
-| Nix unstable | `2.14.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongosh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -141,4 +132,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:51:15Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:39:26Z._
