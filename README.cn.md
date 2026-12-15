@@ -52,18 +52,18 @@ x install mongosh
 
 ## 累计统计
 
-- **发布数**: 157 · **已合并 PR**: 2746 · **开放 PR**: 32 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 4719
+- **发布数**: 157 · **已合并 PR**: 2746 · **开放 PR**: 33 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 4719
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 31 | 8 | 0 | 0 | 53 |
-| last60d | 2026-10-15 | 5 | 63 | 13 | 0 | 0 | 115 |
-| 90d | 2026-09-15 | 8 | 87 | 19 | 0 | 0 | 164 |
-| last180d | 2026-06-17 | 12 | 168 | 24 | 0 | 0 | 326 |
-| 360d | 2025-12-19 | 17 | 271 | 25 | 0 | 0 | 539 |
-| last720d | 2024-12-24 | 31 | 553 | 29 | 0 | 0 | 1063 |
+| 30d | 2026-11-15 | 2 | 31 | 9 | 0 | 0 | 53 |
+| last60d | 2026-10-16 | 5 | 62 | 14 | 0 | 0 | 115 |
+| 90d | 2026-09-16 | 7 | 83 | 20 | 0 | 0 | 164 |
+| last180d | 2026-06-18 | 12 | 168 | 25 | 0 | 0 | 326 |
+| 360d | 2025-12-20 | 17 | 271 | 26 | 0 | 0 | 539 |
+| last720d | 2024-12-25 | 31 | 553 | 30 | 0 | 0 | 1061 |
 
 ## Release 资产
 
@@ -123,6 +123,15 @@ x install mongosh
 | [mongosh-2.14.4-win32-x64.zip.sig](https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-win32-x64.zip.sig) | 833 B | `native/win/x64` |
 | [mongosh-2.14.4-x64.msi](https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-x64.msi) | 63.1 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/mongosh) 上共有 **23** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.14.4` | ✅ latest |
+| Nix unstable | `2.14.3` | ⚠️ outdated |
+
 ## 改进这些数据
 
 mongosh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mongosh` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -132,4 +141,4 @@ mongosh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T13:50:04Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T19:25:06Z._
