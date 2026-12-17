@@ -33,7 +33,7 @@
   "immutable": false,
   "prerelease": false,
   "created_at": "2026-12-10T18:00:22Z",
-  "updated_at": "2026-12-10T18:52:53Z",
+  "updated_at": "2026-12-16T17:27:34Z",
   "published_at": "2026-12-10T18:52:53Z",
   "assets": [
     {
@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 66761208,
       "digest": "sha256:2be9c1435994f265336573f401d508446ebc21f7215df51e1eb0ab10d978245f",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-10T17:24:26Z",
       "updated_at": "2026-12-10T17:24:28Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh-2.14.4.aarch64.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 67624620,
       "digest": "sha256:5b012aed6ecc364bad47a857bc515c0090151a96af49eca02ca547ea3d187548",
-      "download_count": 29,
+      "download_count": 31,
       "created_at": "2026-12-10T17:23:10Z",
       "updated_at": "2026-12-10T17:23:13Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh-2.14.4.x86_64.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 64906048,
       "digest": "sha256:ed660529864336b28b502d0bc3dc3efb8154faa12aa4663af50c54bd1fa469eb",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-10T17:23:35Z",
       "updated_at": "2026-12-10T17:23:37Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh-shared-openssl11-2.14.4.x86_64.rpm"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 59639240,
       "digest": "sha256:399d6221957bb0a8f0b2bf2349ac7a6c547a6309dab83a4c0a8b7384b3ad41aa",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-10T17:23:27Z",
       "updated_at": "2026-12-10T17:23:30Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh-shared-openssl11_2.14.4_amd64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:d45133e3adeb08430fb692ffda36546072979b766f5b463fbf99d15b4fe76860",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-10T17:23:27Z",
       "updated_at": "2026-12-10T17:23:27Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh-shared-openssl11_2.14.4_amd64.deb.sig"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 64965768,
       "digest": "sha256:afbb9ce89a129024777e50aa377695ea9b79c73b0e5b842f45f4887460336f65",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-10T17:24:00Z",
       "updated_at": "2026-12-10T17:24:02Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh-shared-openssl3-2.14.4.x86_64.rpm"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 59693264,
       "digest": "sha256:268697917fad8b1f81e3918f138553d9d72e7a05d9a787dc3e93594461d24403",
-      "download_count": 18,
+      "download_count": 23,
       "created_at": "2026-12-10T17:23:52Z",
       "updated_at": "2026-12-10T17:23:55Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh-shared-openssl3_2.14.4_amd64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:b835e786cc963f6b2c947af6ab81298fcbda61540ceab62a2c91683e5c0f56a5",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-10T17:23:51Z",
       "updated_at": "2026-12-10T17:23:51Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh-shared-openssl3_2.14.4_amd64.deb.sig"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 62085708,
       "digest": "sha256:64f0bcabf73ede5bd3d48406d74a692c48ef31f4a38bfb3937bc8c0a3796a848",
-      "download_count": 71,
+      "download_count": 77,
       "created_at": "2026-12-10T17:23:02Z",
       "updated_at": "2026-12-10T17:23:05Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh_2.14.4_amd64.deb"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:57bcce1e925ef9a8ceefc51827a12c81cd8c612dda35b6401584dae9fdbc8cbe",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-10T17:23:01Z",
       "updated_at": "2026-12-10T17:23:02Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh_2.14.4_amd64.deb.sig"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 59346632,
       "digest": "sha256:ba4c744d7fb08d0fb3fb896aafd6c210ec8dcb4fae35e0b3848ccb08efa4e093",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-10T17:24:18Z",
       "updated_at": "2026-12-10T17:24:20Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongodb-mongosh_2.14.4_arm64.deb"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 71794725,
       "digest": "sha256:6da40b1799e4879eecfe32f430ec6e8076c1397860ccb6c7c636d0cf4da4b59e",
-      "download_count": 189,
+      "download_count": 215,
       "created_at": "2026-12-10T17:22:43Z",
       "updated_at": "2026-12-10T17:22:46Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-darwin-arm64.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 73924631,
       "digest": "sha256:d39425ba9c6cd2d4dadbfe375c03359234cbc17d00fe3ede8190cbabddf634fb",
-      "download_count": 79,
+      "download_count": 85,
       "created_at": "2026-12-10T17:22:33Z",
       "updated_at": "2026-12-10T17:22:38Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-darwin-x64.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 90904685,
       "digest": "sha256:141454801a1dcd336b9f1fa5be78a6b60db6608b3fd829c41015a4812f10bf76",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-10T17:24:34Z",
       "updated_at": "2026-12-10T17:24:38Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-arm64-openssl11.tgz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:0208a441e68525bb05c33c5f8e5b8f0527cb15284ff408bc6537b32640427607",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-10T17:24:32Z",
       "updated_at": "2026-12-10T17:24:33Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-arm64-openssl11.tgz.sig"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 90984284,
       "digest": "sha256:eeaa8556691bc60e061eba585f7599adf74d409021b1c43cc944ea627f1b946a",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-10T17:25:01Z",
       "updated_at": "2026-12-10T17:25:04Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-arm64-openssl3.tgz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:bc6f2f59172b3d40bc737aee1ce7963d8bad02de2fd65bf42437ce464c84c1be",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-10T17:25:00Z",
       "updated_at": "2026-12-10T17:25:00Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-arm64-openssl3.tgz.sig"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 94652296,
       "digest": "sha256:1709414191eee59c0066f8b343db25bc342978ba5bff141ce2d77f3d8e0a49bb",
-      "download_count": 108,
+      "download_count": 122,
       "created_at": "2026-12-10T17:24:08Z",
       "updated_at": "2026-12-10T17:24:11Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-arm64.tgz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:5a89a843d42b62874fdeb858c252b7ba80c29aaed427a617b592ad556156ea52",
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2026-12-10T17:24:07Z",
       "updated_at": "2026-12-10T17:24:07Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-arm64.tgz.sig"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 102061559,
       "digest": "sha256:af2e5b01ccf2683afa1eaf4545fd70bd0d8c6c296f0485cb35936a0a20b36df8",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-10T17:26:10Z",
       "updated_at": "2026-12-10T17:26:14Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-ppc64le-openssl3.tgz"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 91586920,
       "digest": "sha256:dd9914b9b37b9d6091f3a192014f7d7ddfb80c9ca48d462a01d8e5eac879c771",
-      "download_count": 53,
+      "download_count": 57,
       "created_at": "2026-12-10T17:23:19Z",
       "updated_at": "2026-12-10T17:23:22Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-x64-openssl11.tgz"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:fb170e386750b4804fcec56c58d8a5062514b9d8b417145588621a59ac279ee2",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-10T17:23:18Z",
       "updated_at": "2026-12-10T17:23:18Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-x64-openssl11.tgz.sig"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 91664313,
       "digest": "sha256:1c6aa7f1508680000300f0c1958d2f779d8e10aef2db6731d1ada570abfdd35b",
-      "download_count": 871,
+      "download_count": 1060,
       "created_at": "2026-12-10T17:23:43Z",
       "updated_at": "2026-12-10T17:23:46Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-x64-openssl3.tgz"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:dd28a21d28ee313b0328c4d0c7ddc09833ceafba4af7c5435e2e6378d83d3010",
-      "download_count": 86,
+      "download_count": 95,
       "created_at": "2026-12-10T17:23:41Z",
       "updated_at": "2026-12-10T17:23:41Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-x64-openssl3.tgz.sig"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 94944928,
       "digest": "sha256:1af802ab2bc0230487001d1920fd7ef36bce7088812958e24e84d2b42e36c81d",
-      "download_count": 3599,
+      "download_count": 3954,
       "created_at": "2026-12-10T17:22:52Z",
       "updated_at": "2026-12-10T17:22:57Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-x64.tgz"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:188beda9a256ed43333ffc884eb7337d9c95b28f5fbb832d4f16914a62093014",
-      "download_count": 120,
+      "download_count": 122,
       "created_at": "2026-12-10T17:22:51Z",
       "updated_at": "2026-12-10T17:22:51Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-x64.tgz.sig"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 63613199,
       "digest": "sha256:9b7123c2992a289632d0f15ad4d2c16dc71d2208a86e953d17afde5eb85fd7bf",
-      "download_count": 367,
+      "download_count": 425,
       "created_at": "2026-12-10T17:27:23Z",
       "updated_at": "2026-12-10T17:27:25Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-win32-x64.zip"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:701a9f177955fa0e8b5cf07767a2d3a4e98765b9399b58cbcf018896aede476c",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-12-10T17:27:22Z",
       "updated_at": "2026-12-10T17:27:23Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-win32-x64.zip.sig"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 66125824,
       "digest": "sha256:e94b6d708aede5a55546ef2280c62f88b8a8da02efce4e3e17cd9300e3f6d4a1",
-      "download_count": 388,
+      "download_count": 437,
       "created_at": "2026-12-10T17:27:31Z",
       "updated_at": "2026-12-10T17:27:33Z",
       "browser_download_url": "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-x64.msi"
@@ -1947,5 +1947,5 @@
   ],
   "tarball_url": "https://api.github.com/repos/mongodb-js/mongosh/tarball/v2.14.4",
   "zipball_url": "https://api.github.com/repos/mongodb-js/mongosh/zipball/v2.14.4",
-  "body": "## Features\n\n- Set ACL for directory on Windows installations (MONGOSH-2633, #2950)\n- **telemetry**: Fallback to read machine-id files (MONGOSH-3791, #2945)\n\n\n## Bug Fixes\n\n- **cli-repl**: Run redaction again on multiline history entries (MONGOSH-1880, #2949)\n- **shell-api**: Remove unused reconstructCursor API (MONGOSH-3588, #2927)\n\n\n\nSee an overview of all solved issues [in Jira](https://jira.mongodb.org/issues/?jql=project%20%3D%20MONGOSH%20AND%20fixVersion%20%3D%202.14.4)"
+  "body": "## Features\r\n\r\n- Set ACL for directory on Windows installations (MONGOSH-2633, #2950)\r\n\r\n## Bug Fixes\r\n\r\n- Run redaction again on multiline history entries (MONGOSH-1880, #2949)\r\n- deps: Updated node.js to the latest version\r\n\r\n\r\nSee an overview of all solved issues [in Jira](https://jira.mongodb.org/issues/?jql=project%20%3D%20MONGOSH%20AND%20fixVersion%20%3D%202.14.4)"
 }
