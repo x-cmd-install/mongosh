@@ -14,11 +14,11 @@ x install mongosh
 
 ## Code insight
 
-Total: **180,912** lines of code across **768** files in the top 5 languages.
+Total: **180,996** lines of code across **768** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 94,561 | 6,184 | 9,303 | 389 |
+| TypeScript | 94,645 | 6,187 | 9,304 | 389 |
 | Json | 74,939 | 0 | 2 | 100 |
 | Tsx | 3,423 | 123 | 558 | 38 |
 | JavaScript | 3,373 | 934 | 288 | 212 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.14.4` (2026-12-10)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 53
 
 ## Popularity
 
-- **Stars**: 404 · **Forks**: 96 · **Open issues**: 0 · **Contributors**: 82
+- **Stars**: 404 · **Forks**: 96 · **Open issues**: 0 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2751 · **Open PRs**: 32 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4729
+- **Releases**: 157 · **Merged PRs**: 2754 · **Open PRs**: 32 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4733
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 33 | 7 | 0 | 0 | 63 |
-| last60d | 2026-10-19 | 5 | 67 | 13 | 0 | 0 | 125 |
-| 90d | 2026-09-19 | 6 | 87 | 19 | 0 | 0 | 174 |
-| last180d | 2026-06-21 | 12 | 172 | 24 | 0 | 0 | 336 |
-| 360d | 2025-12-23 | 17 | 276 | 25 | 0 | 0 | 549 |
-| last720d | 2024-12-28 | 31 | 558 | 29 | 0 | 0 | 1071 |
+| 30d | 2026-11-19 | 2 | 33 | 6 | 0 | 0 | 67 |
+| last60d | 2026-10-20 | 5 | 68 | 13 | 0 | 0 | 129 |
+| 90d | 2026-09-20 | 6 | 90 | 19 | 0 | 0 | 178 |
+| last180d | 2026-06-22 | 12 | 173 | 24 | 0 | 0 | 340 |
+| 360d | 2025-12-24 | 17 | 279 | 25 | 0 | 0 | 553 |
+| last720d | 2024-12-29 | 31 | 561 | 29 | 0 | 0 | 1075 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:00:35Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:54:35Z._
