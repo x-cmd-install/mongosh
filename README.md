@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.14.4` (2026-12-10)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-20
 - **Assets in release**: 53
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2754 · **Open PRs**: 32 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4733
+- **Releases**: 157 · **Merged PRs**: 2754 · **Open PRs**: 32 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4734
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 33 | 6 | 0 | 0 | 67 |
-| last60d | 2026-10-20 | 5 | 68 | 13 | 0 | 0 | 129 |
-| 90d | 2026-09-20 | 6 | 90 | 19 | 0 | 0 | 178 |
-| last180d | 2026-06-22 | 12 | 173 | 24 | 0 | 0 | 340 |
-| 360d | 2025-12-24 | 17 | 279 | 25 | 0 | 0 | 553 |
-| last720d | 2024-12-29 | 31 | 561 | 29 | 0 | 0 | 1075 |
+| 30d | 2026-11-20 | 1 | 33 | 6 | 0 | 0 | 58 |
+| last60d | 2026-10-21 | 5 | 68 | 13 | 0 | 0 | 118 |
+| 90d | 2026-09-21 | 6 | 89 | 19 | 0 | 0 | 169 |
+| last180d | 2026-06-23 | 12 | 172 | 24 | 0 | 0 | 325 |
+| 360d | 2025-12-25 | 17 | 279 | 25 | 0 | 0 | 553 |
+| last720d | 2024-12-30 | 31 | 561 | 29 | 0 | 0 | 1075 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:54:35Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:43:57Z._
