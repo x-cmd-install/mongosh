@@ -58,12 +58,12 @@ x install mongosh
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 33 | 6 | 0 | 0 | 58 |
-| last60d | 2026-10-21 | 5 | 68 | 13 | 0 | 0 | 118 |
-| 90d | 2026-09-21 | 6 | 89 | 19 | 0 | 0 | 169 |
-| last180d | 2026-06-23 | 12 | 172 | 24 | 0 | 0 | 325 |
-| 360d | 2025-12-25 | 17 | 279 | 25 | 0 | 0 | 553 |
-| last720d | 2024-12-30 | 31 | 561 | 29 | 0 | 0 | 1075 |
+| 30d | 2026-11-21 | 1 | 33 | 6 | 0 | 0 | 58 |
+| last60d | 2026-10-22 | 5 | 66 | 12 | 0 | 0 | 118 |
+| 90d | 2026-09-22 | 6 | 88 | 19 | 0 | 0 | 169 |
+| last180d | 2026-06-24 | 12 | 170 | 24 | 0 | 0 | 325 |
+| 360d | 2025-12-26 | 17 | 279 | 25 | 0 | 0 | 553 |
+| last720d | 2024-12-31 | 31 | 561 | 29 | 0 | 0 | 1075 |
 
 ## Release 资产
 
@@ -123,6 +123,15 @@ x install mongosh
 | [mongosh-2.14.4-win32-x64.zip.sig](https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-win32-x64.zip.sig) | 833 B | `native/win/x64` |
 | [mongosh-2.14.4-x64.msi](https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-x64.msi) | 63.1 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/mongosh) 上共有 **23** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.14.4` | ✅ latest |
+| Nix unstable | `2.14.4` | ✅ latest |
+
 ## 改进这些数据
 
 mongosh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mongosh` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -132,4 +141,4 @@ mongosh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:43:58Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:14:01Z._

@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 33 | 6 | 0 | 0 | 58 |
-| last60d | 2026-10-21 | 5 | 68 | 13 | 0 | 0 | 118 |
-| 90d | 2026-09-21 | 6 | 89 | 19 | 0 | 0 | 169 |
-| last180d | 2026-06-23 | 12 | 172 | 24 | 0 | 0 | 325 |
-| 360d | 2025-12-25 | 17 | 279 | 25 | 0 | 0 | 553 |
-| last720d | 2024-12-30 | 31 | 561 | 29 | 0 | 0 | 1075 |
+| 30d | 2026-11-21 | 1 | 33 | 6 | 0 | 0 | 58 |
+| last60d | 2026-10-22 | 5 | 66 | 12 | 0 | 0 | 118 |
+| 90d | 2026-09-22 | 6 | 88 | 19 | 0 | 0 | 169 |
+| last180d | 2026-06-24 | 12 | 170 | 24 | 0 | 0 | 325 |
+| 360d | 2025-12-26 | 17 | 279 | 25 | 0 | 0 | 553 |
+| last720d | 2024-12-31 | 31 | 561 | 29 | 0 | 0 | 1075 |
 
 ## Release assets
 
@@ -123,6 +123,15 @@ Lowest-scoring checks:
 | [mongosh-2.14.4-win32-x64.zip.sig](https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-win32-x64.zip.sig) | 833 B | `native/win/x64` |
 | [mongosh-2.14.4-x64.msi](https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-x64.msi) | 63.1 MiB | `other` |
 
+## Distribution status
+
+Reported by **23** distros on [repology.org](https://repology.org/project/mongosh). **8** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.14.4` | ✅ latest |
+| Nix unstable | `2.14.4` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongosh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -132,4 +141,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:43:57Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:14:01Z._
