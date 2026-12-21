@@ -2,9 +2,9 @@
   srcname: mongosh
   binname: mongosh
   visiblename: mongosh
-  version: 2.14.3
-  origversion: 2.14.3-1
-  status: outdated
+  version: 2.14.4
+  origversion: 2.14.4-1
+  status: newest
   summary: Rich Node.js REPL for interacting with MongoDB instances.
   maintainers:
     - dfimium499@aur
@@ -263,9 +263,9 @@
 - repo: nix_unstable
   srcname: mongosh
   visiblename: mongosh
-  version: 2.14.3
+  version: 2.14.4
   origversion: null
-  status: outdated
+  status: newest
   summary: MongoDB Shell
   maintainers:
     - wentworth@outlook.com
