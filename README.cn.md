@@ -24,16 +24,6 @@ x install mongosh
 | JavaScript | 3,373 | 934 | 288 | 212 |
 | Kotlin | 2,821 | 43 | 375 | 29 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **6.3 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (3/10) — Found 9/24 approved changesets -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/mongodb-js/mongosh>
@@ -52,18 +42,18 @@ x install mongosh
 
 ## 累计统计
 
-- **发布数**: 157 · **已合并 PR**: 2757 · **开放 PR**: 32 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 4739
+- **发布数**: 157 · **已合并 PR**: 2757 · **开放 PR**: 33 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 4739
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 35 | 6 | 0 | 0 | 63 |
-| last60d | 2026-10-25 | 4 | 67 | 12 | 0 | 0 | 123 |
-| 90d | 2026-09-25 | 6 | 91 | 19 | 0 | 0 | 174 |
-| last180d | 2026-06-27 | 11 | 172 | 24 | 0 | 0 | 330 |
-| 360d | 2025-12-29 | 17 | 282 | 25 | 0 | 0 | 558 |
-| last720d | 2025-01-03 | 31 | 564 | 29 | 0 | 0 | 1080 |
+| 30d | 2026-11-25 | 1 | 34 | 7 | 0 | 0 | 63 |
+| last60d | 2026-10-26 | 4 | 67 | 13 | 0 | 0 | 123 |
+| 90d | 2026-09-26 | 6 | 91 | 20 | 0 | 0 | 174 |
+| last180d | 2026-06-28 | 11 | 172 | 25 | 0 | 0 | 330 |
+| 360d | 2025-12-30 | 17 | 282 | 26 | 0 | 0 | 558 |
+| last720d | 2025-01-04 | 31 | 564 | 30 | 0 | 0 | 1080 |
 
 ## Release 资产
 
@@ -132,4 +122,4 @@ mongosh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T05:51:25Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T05:42:17Z._

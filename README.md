@@ -24,16 +24,6 @@ Total: **181,799** lines of code across **769** files in the top 5 languages.
 | JavaScript | 3,373 | 934 | 288 | 212 |
 | Kotlin | 2,821 | 43 | 375 | 29 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.3 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (3/10) — Found 9/24 approved changesets -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/mongodb-js/mongosh>
@@ -52,18 +42,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2757 · **Open PRs**: 32 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4739
+- **Releases**: 157 · **Merged PRs**: 2757 · **Open PRs**: 33 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4739
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 35 | 6 | 0 | 0 | 63 |
-| last60d | 2026-10-25 | 4 | 67 | 12 | 0 | 0 | 123 |
-| 90d | 2026-09-25 | 6 | 91 | 19 | 0 | 0 | 174 |
-| last180d | 2026-06-27 | 11 | 172 | 24 | 0 | 0 | 330 |
-| 360d | 2025-12-29 | 17 | 282 | 25 | 0 | 0 | 558 |
-| last720d | 2025-01-03 | 31 | 564 | 29 | 0 | 0 | 1080 |
+| 30d | 2026-11-25 | 1 | 34 | 7 | 0 | 0 | 63 |
+| last60d | 2026-10-26 | 4 | 67 | 13 | 0 | 0 | 123 |
+| 90d | 2026-09-26 | 6 | 91 | 20 | 0 | 0 | 174 |
+| last180d | 2026-06-28 | 11 | 172 | 25 | 0 | 0 | 330 |
+| 360d | 2025-12-30 | 17 | 282 | 26 | 0 | 0 | 558 |
+| last720d | 2025-01-04 | 31 | 564 | 30 | 0 | 0 | 1080 |
 
 ## Release assets
 
@@ -132,4 +122,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:51:24Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:42:16Z._
