@@ -33,7 +33,7 @@ Total: **181,799** lines of code across **769** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.14.4` (2026-12-10)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-27
 - **Assets in release**: 53
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **181,799** lines of code across **769** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2757 · **Open PRs**: 33 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4739
+- **Releases**: 157 · **Merged PRs**: 2757 · **Open PRs**: 33 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4740
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 26 | 6 | 0 | 0 | 63 |
-| last60d | 2026-10-27 | 4 | 65 | 13 | 0 | 0 | 123 |
-| 90d | 2026-09-27 | 6 | 91 | 20 | 0 | 0 | 174 |
-| last180d | 2026-06-29 | 11 | 170 | 25 | 0 | 0 | 330 |
-| 360d | 2025-12-31 | 17 | 282 | 26 | 0 | 0 | 558 |
-| last720d | 2025-01-05 | 31 | 564 | 30 | 0 | 0 | 1080 |
+| 30d | 2026-11-27 | 1 | 26 | 6 | 0 | 0 | 41 |
+| last60d | 2026-10-28 | 4 | 64 | 13 | 0 | 0 | 109 |
+| 90d | 2026-09-28 | 6 | 90 | 20 | 0 | 0 | 165 |
+| last180d | 2026-06-30 | 10 | 167 | 25 | 0 | 0 | 315 |
+| 360d | 2026-01-01 | 17 | 282 | 26 | 0 | 0 | 556 |
+| last720d | 2025-01-06 | 31 | 562 | 30 | 0 | 0 | 1080 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:37:57Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:37Z._
