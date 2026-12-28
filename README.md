@@ -48,12 +48,12 @@ Total: **181,799** lines of code across **769** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 26 | 6 | 0 | 0 | 41 |
-| last60d | 2026-10-28 | 4 | 64 | 13 | 0 | 0 | 109 |
-| 90d | 2026-09-28 | 6 | 90 | 20 | 0 | 0 | 165 |
-| last180d | 2026-06-30 | 10 | 167 | 25 | 0 | 0 | 315 |
-| 360d | 2026-01-01 | 17 | 282 | 26 | 0 | 0 | 556 |
-| last720d | 2025-01-06 | 31 | 562 | 30 | 0 | 0 | 1080 |
+| 30d | 2026-11-28 | 1 | 26 | 6 | 0 | 0 | 41 |
+| last60d | 2026-10-29 | 4 | 60 | 13 | 0 | 0 | 109 |
+| 90d | 2026-09-29 | 6 | 89 | 19 | 0 | 0 | 165 |
+| last180d | 2026-07-01 | 10 | 163 | 25 | 0 | 0 | 315 |
+| 360d | 2026-01-02 | 17 | 282 | 26 | 0 | 0 | 556 |
+| last720d | 2025-01-07 | 30 | 562 | 30 | 0 | 0 | 1078 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:37Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T05:57:08Z._
