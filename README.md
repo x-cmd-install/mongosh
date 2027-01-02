@@ -42,18 +42,18 @@ Total: **181,806** lines of code across **769** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2760 · **Open PRs**: 37 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4746
+- **Releases**: 157 · **Merged PRs**: 2760 · **Open PRs**: 40 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 4746
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 18 | 10 | 0 | 0 | 47 |
-| last60d | 2026-11-02 | 3 | 61 | 17 | 0 | 0 | 115 |
-| 90d | 2026-10-03 | 6 | 87 | 23 | 0 | 0 | 171 |
-| last180d | 2026-07-05 | 9 | 166 | 29 | 0 | 0 | 321 |
-| 360d | 2026-01-06 | 17 | 284 | 30 | 0 | 0 | 562 |
-| last720d | 2025-01-11 | 30 | 562 | 34 | 0 | 0 | 1078 |
+| 30d | 2026-12-03 | 1 | 17 | 14 | 0 | 0 | 47 |
+| last60d | 2026-11-03 | 3 | 61 | 19 | 0 | 0 | 115 |
+| 90d | 2026-10-04 | 6 | 87 | 26 | 0 | 0 | 171 |
+| last180d | 2026-07-06 | 9 | 165 | 32 | 0 | 0 | 321 |
+| 360d | 2026-01-07 | 17 | 284 | 33 | 0 | 0 | 562 |
+| last720d | 2025-01-12 | 30 | 562 | 37 | 0 | 0 | 1078 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for mongosh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:30:03Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:52:11Z._
